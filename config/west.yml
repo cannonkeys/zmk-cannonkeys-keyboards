@@ -18,6 +18,11 @@ manifest:
     - name: zmk-gpio-behavior
       remote: awkannan
       revision: v1.0.0
+    # Runtime re-pairing of split halves (&split_forget, boot-hold reset).
+    # No release tag yet (pending hardware test): pin main @ 2026-12-17.
+    - name: zmk-split-pairing
+      remote: awkannan
+      revision: 5af3cd08f11325295b9a791d0f2ecfcf59e61aee
     # Status LEDs driven through the RGB underglow strip (cerberus).
     - name: zmk-smart-rgbled-widget
       remote: awkannan

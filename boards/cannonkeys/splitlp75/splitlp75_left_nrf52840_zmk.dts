@@ -9,6 +9,12 @@
 
 / {
 
+    // Hold Esc + ` for 3 s right after power-on: forget the right half.
+    split_pairing_boot_reset {
+        compatible = "zmk,split-pairing-boot-reset";
+        key-positions = <0 16>;
+    };
+
     chosen {
         zmk,battery = &vbatt;
     };
