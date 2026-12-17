@@ -1,0 +1,11 @@
+file_format: "1"
+id: soleil//zmk
+name: soleil
+type: board
+arch: arm
+features:
+  - keys
+outputs:
+  - usb
+  - ble
+url: https://cannonkeys.com/

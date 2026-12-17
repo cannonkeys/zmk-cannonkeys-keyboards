@@ -1,0 +1,14 @@
+identifier: photon/nrf52840/zmk
+name: photon
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+supported:
+  - adc
+  - usb_device
+  - ble
+  - ieee802154
+  - pwm
+  - watchdog

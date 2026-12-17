@@ -1,0 +1,1 @@
+target_sources_ifdef(CONFIG_PHOTON_LED_WIDGET app PRIVATE leds.c)

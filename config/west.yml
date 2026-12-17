@@ -4,7 +4,11 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: awkannan
       url-base: https://github.com/awkannan
+    - name: caksoylar
+      url-base: https://github.com/caksoylar
   projects:
+    # ZMK fork: upstream ZMK (Zephyr 4.1) + runtime sleep toggle (&sleep) and
+    # an underglow state getter used by zmk-smart-rgbled-widget.
     - name: zmk
       remote: awkannan
       revision: develop
@@ -12,8 +16,13 @@ manifest:
     - name: zmk-gpio-behavior
       remote: awkannan
       revision: main
+    # Status LEDs driven through the RGB underglow strip (cerberus).
     - name: zmk-smart-rgbled-widget
       remote: awkannan
+      revision: main
+    # Status LEDs driven by plain GPIO LEDs (soleil, bullet_train, splitlp75).
+    - name: zmk-rgbled-widget
+      remote: caksoylar
       revision: main
   self:
     path: config
