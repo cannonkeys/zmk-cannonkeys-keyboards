@@ -1,0 +1,36 @@
+# Copyright (c) 2024 CannonKeys LLC
+# SPDX-License-Identifier: MIT
+
+config PHOTON_LED_WIDGET
+    bool "Enable Photon red/blue LED widget for showing battery and output status"
+
+if PHOTON_LED_WIDGET
+
+config LED
+    default y
+
+config PHOTON_LED_WIDGET_BATTERY_BLINK_MS
+    int "Duration of battery level blink in ms"
+    default 2000
+
+config PHOTON_LED_WIDGET_OUTPUT_BLINK_MS
+    int "Duration of BLE connection status blink in ms"
+    default 1000
+
+config PHOTON_LED_WIDGET_INTERVAL_MS
+    int "Minimum wait duration between two blinks in ms"
+    default 500
+
+config PHOTON_LED_WIDGET_BATTERY_LEVEL_HIGH
+    int "High battery level percentage"
+    default 80
+
+config PHOTON_LED_WIDGET_BATTERY_LEVEL_LOW
+    int "Low battery level percentage"
+    default 20
+
+config PHOTON_LED_WIDGET_BATTERY_LEVEL_CRITICAL
+    int "Critical battery level percentage"
+    default 5
+    
+endif

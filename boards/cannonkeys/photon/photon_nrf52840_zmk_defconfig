@@ -28,6 +28,9 @@ CONFIG_ZMK_RGB_UNDERGLOW_BRT_MAX=50
 
 CONFIG_ZMK_SLEEP=y
 
+# Red/blue status LED widget (board-local, see leds.c); the third LED is the hardware charge indicator
+CONFIG_PHOTON_LED_WIDGET=y
+
 # Uncomment to enable encoder
 CONFIG_EC11=y
 CONFIG_EC11_TRIGGER_GLOBAL_THREAD=y
