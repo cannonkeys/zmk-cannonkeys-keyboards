@@ -64,4 +64,28 @@ include:
     shield: nice_view
     snippet: studio-rpc-usb-uart
     cmake-args: -DCONFIG_ZMK_STUDIO=y
-    artifact-name: link_left_studio  
+    artifact-name: link_left_studio
+  - board: soleil
+    artifact-name: soleil
+  - board: soleil
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    artifact-name: soleil_studio
+  - board: bullet_train
+    artifact-name: bullet_train
+  - board: bullet_train
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    artifact-name: bullet_train_studio
+  - board: splitlp75_left
+    artifact-name: splitlp75_left
+  - board: splitlp75_left
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    artifact-name: splitlp75_left_studio
+  - board: splitlp75_right
+    artifact-name: splitlp75_right
+  - board: splitlp75_right
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    artifact-name: splitlp75_right_studio
