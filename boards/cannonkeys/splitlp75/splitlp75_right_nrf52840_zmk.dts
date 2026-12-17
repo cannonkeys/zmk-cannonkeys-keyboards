@@ -8,6 +8,12 @@
 #include "splitlp75.dtsi"
 
 / {
+
+    // Hold Del + Home for 3 s right after power-on: forget the left half.
+    split_pairing_boot_reset {
+        compatible = "zmk,split-pairing-boot-reset";
+        key-positions = <15 30>;
+    };
     chosen {
         zmk,battery = &vbatt;
     };
