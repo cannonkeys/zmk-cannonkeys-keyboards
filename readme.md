@@ -56,3 +56,13 @@ west build -p -b minimi40//zmk -- -DZMK_EXTRA_MODULES=/path/to/zmk-cannonkeys-ke
 
 Studio builds add `-S studio-rpc-usb-uart -- -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n`.
 See `config/west.yml` for the ZMK fork and modules this depends on.
+
+## Dependency versions
+
+All dependencies in `config/west.yml` are pinned, so builds don't change unless we change them:
+
+- Our own repos use release tags: `awkannan/zmk` (`awkannan-vX.Y.Z`), `zmk-smart-rgbled-widget` and `zmk-gpio-behavior` (`vX.Y.Z`).
+- Third-party repos use exact commits (`caksoylar/zmk-rgbled-widget`).
+- The CI workflow in `.github/workflows/build.yml` is pinned to the upstream ZMK commit our fork is based on. Move it to a release tag (e.g. `@v0.4`) once ZMK releases one on Zephyr 4.1.
+
+To update a dependency: tag a release in that repo (or pick the commit), bump its `revision` here, and let CI build every board before merging.
