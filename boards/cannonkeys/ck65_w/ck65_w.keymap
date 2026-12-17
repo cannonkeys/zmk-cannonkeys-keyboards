@@ -69,7 +69,7 @@
         compatible = "zmk,combos";
         combo_bt {
             timeout-ms = <50>;
-            key-positions = <59 68>;
+            key-positions = <59 67>;
             bindings = <&mo 2>;
         };
     };
