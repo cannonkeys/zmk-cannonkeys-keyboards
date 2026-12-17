@@ -5,87 +5,86 @@
 # pass flags to the build command and `artifact-name` to assign a name to
 # distinguish build outputs from each other:
 #
-# board: [ "nice_nano_v2" ]
+# board: [ "nice_nano//zmk" ]
 # shield: [ "corne_left", "corne_right" ]
 # include:
-#   - board: bdn9_rev2
-#   - board: nice_nano_v2
+#   - board: bdn9//zmk
+#   - board: nice_nano//zmk
 #     shield: reviung41
-#   - board: nice_nano_v2
+#   - board: nice_nano//zmk
 #     shield: corne_left
 #     cmake-args: -DCONFIG_ZMK_USB_LOGGING=y
 #     artifact-name: corne_left_with_logging
 #
 ---
-board: ["minimi40"]
 include:
-  - board: bakeneko60_go
+  - board: bakeneko60_go//zmk
     artifact-name: bakeneko60_go
-  - board: bakeneko60_go
+  - board: bakeneko60_go//zmk
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
-    artifact-name: bakeneko60_go_studio  
-  - board: ck65_w
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
+    artifact-name: bakeneko60_go_studio
+  - board: ck65_w//zmk
     artifact-name: ck65_w
-  - board: ck65_w
+  - board: ck65_w//zmk
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
     artifact-name: ck65_w_studio
-  - board: ck60_w
+  - board: ck60_w//zmk
     artifact-name: ck60_w
-  - board: ck60_w
+  - board: ck60_w//zmk
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
     artifact-name: ck60_w_studio
-  - board: photon
+  - board: photon//zmk
     artifact-name: photon
-  - board: photon
+  - board: photon//zmk
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
     artifact-name: photon_studio
-  - board: minimi40
+  - board: minimi40//zmk
     artifact-name: minimi40
-  - board: minimi40
+  - board: minimi40//zmk
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
     artifact-name: minimi40_studio
-  - board: cerberus
+  - board: cerberus//zmk
     artifact-name: cerberus
-  - board: cerberus
+  - board: cerberus//zmk
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
     artifact-name: cerberus_studio
-  - board: link_right
+  - board: link_right//zmk
     shield: nice_view
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
     artifact-name: link_right_studio
-  - board: link_left
+  - board: link_left//zmk
     shield: nice_view
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
     artifact-name: link_left_studio
-  - board: soleil
+  - board: soleil//zmk
     artifact-name: soleil
-  - board: soleil
+  - board: soleil//zmk
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
     artifact-name: soleil_studio
-  - board: bullet_train
+  - board: bullet_train//zmk
     artifact-name: bullet_train
-  - board: bullet_train
+  - board: bullet_train//zmk
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
     artifact-name: bullet_train_studio
-  - board: splitlp75_left
+  - board: splitlp75_left//zmk
     artifact-name: splitlp75_left
-  - board: splitlp75_left
+  - board: splitlp75_left//zmk
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
     artifact-name: splitlp75_left_studio
-  - board: splitlp75_right
+  - board: splitlp75_right//zmk
     artifact-name: splitlp75_right
-  - board: splitlp75_right
+  - board: splitlp75_right//zmk
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
     artifact-name: splitlp75_right_studio

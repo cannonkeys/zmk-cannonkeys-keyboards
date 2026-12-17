@@ -29,3 +29,30 @@ Please use the Cerberus firmware
 ### Photon
 
 Please use the Photon firmware
+
+### Link
+
+Please use the Link firmware (flash `link_left` and `link_right` to the matching halves)
+
+### Soleil
+
+Please use the Soleil firmware
+
+### Bullet Train
+
+Please use the Bullet Train firmware
+
+### Split LP75
+
+Please use the Split LP75 firmware (flash `splitlp75_left` and `splitlp75_right` to the matching halves)
+
+## Building locally
+
+This module targets ZMK on Zephyr 4.1 (HWMv2). Boards are built with the `zmk` variant, e.g.:
+
+```sh
+west build -p -b minimi40//zmk -- -DZMK_EXTRA_MODULES=/path/to/zmk-cannonkeys-keyboards
+```
+
+Studio builds add `-S studio-rpc-usb-uart -- -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n`.
+See `config/west.yml` for the ZMK fork and modules this depends on.
