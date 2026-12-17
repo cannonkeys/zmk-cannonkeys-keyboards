@@ -2,6 +2,6 @@ on: [push, pull_request, workflow_dispatch]
 
 jobs:
   build:
-    # Pinned to the upstream ZMK commit our fork (awkannan-v1.0.0) is based on; ZMK has
+    # Pinned to the upstream ZMK commit our fork (awkannan-v1.1.0) is based on; ZMK has
     # no Zephyr 4.1 release yet. Switch to @v0.4 once it is released.
     uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@603bc3c75759ae59ead26d7e772f91157833a2e8
