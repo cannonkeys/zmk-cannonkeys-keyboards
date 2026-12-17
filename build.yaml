@@ -54,11 +54,10 @@ include:
     snippet: studio-rpc-usb-uart
     cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
     artifact-name: cerberus_studio
+  # Studio only runs on the split central (left); the peripheral uses a plain build.
   - board: link_right//zmk
     shield: nice_view
-    snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
-    artifact-name: link_right_studio
+    artifact-name: link_right
   - board: link_left//zmk
     shield: nice_view
     snippet: studio-rpc-usb-uart
@@ -84,7 +83,3 @@ include:
     artifact-name: splitlp75_left_studio
   - board: splitlp75_right//zmk
     artifact-name: splitlp75_right
-  - board: splitlp75_right//zmk
-    snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
-    artifact-name: splitlp75_right_studio
