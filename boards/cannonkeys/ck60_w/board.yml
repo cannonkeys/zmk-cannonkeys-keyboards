@@ -1,0 +1,7 @@
+board:
+  name: ck60_w
+  vendor: cannonkeys
+  socs:
+    - name: nrf52840
+      variants:
+        - name: zmk
